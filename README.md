@@ -8,8 +8,11 @@ ideal para cualquier persona que desee hacer un pedido rápido y sin
 complicaciones.  
 
 ## 👤 Créditos
+
 Autores: Bernardo Palacios Caballero y Rodrigo Robledo Ordoñez.
+
 Imagen del backend en Docker: discoduroderoer/burguer-queen:v1
+
 Proyecto construido con Ionic Framework y Angular.
   
 ## ✨ Características  
