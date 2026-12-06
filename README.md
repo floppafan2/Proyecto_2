@@ -7,7 +7,7 @@ pedido con pago integrado en pocos pasos. La interfaz es amigable e intuitiva,
 ideal para cualquier persona que desee hacer un pedido rápido y sin  
 complicaciones.  
 
-# 👤 Créditos
+## 👤 Créditos
 Autores: Bernardo Palacios Caballero y Rodrigo Robledo Ordoñez.
 Imagen del backend en Docker: discoduroderoer/burguer-queen:v1
 Proyecto construido con Ionic Framework y Angular.
@@ -57,7 +57,7 @@ Asegúrate de tener instalado en tu equipo:
    ```bash  
    git clone https://github.com/Mer2201/Proyecto-Burguer-Queen.git  
    cd Proyecto-Burguer-Queen
-Instala las dependencias del frontend
+### Instala las dependencias del frontend
 
 npm install
 Levanta el backend y la base de datos con Docker
@@ -76,11 +76,11 @@ npm start
 La aplicación estará disponible en http://localhost:8100 (Ionic) o
 http://localhost:4200 (Angular CLI).
 
-📱 Ejecutar en dispositivo nativo (opcional)
+### 📱 Ejecutar en dispositivo nativo (opcional)
 ionic build  
 npx cap sync  
 npx cap open android   # o: npx cap open ios
-🧪 Scripts disponibles
+### 🧪 Scripts disponibles
 Comando	Descripción
 npm start	Servidor de desarrollo (ng serve).
 npm run build	Compilación de producción.
