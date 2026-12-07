@@ -58,7 +58,7 @@ Asegúrate de tener instalado en tu equipo:
 1. **Clona el repositorio**  
   
    ```bash  
-   git clone https://github.com/Mer2201/Proyecto-Burguer-Queen.git  
+   git clone https://github.com/floppafan2/Proyecto_2.git  
    cd Proyecto-Burguer-Queen
 ### Instala las dependencias del frontend
 
