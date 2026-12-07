@@ -1,6 +1,6 @@
 export const environment = {
   production: true,
-  urlApi:'http://172.22.48.1:3000/api/v1/',
+  urlApi:'https://refactored-pancake-j7gvwqxv9q53p9pj-3000.app.github.dev/api/v1/',
 
   publishkey:
   'pk_test_51RPXrPR0tUdn8GH4TaWEI3IonuZspeNdbuL0k5mNLihccMlgMeTLqNvt3b5V9dMdJ8UF08jiBxlTq7HO13CfwiJT00Utm1GFDn',
